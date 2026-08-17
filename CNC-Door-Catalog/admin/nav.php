@@ -1,0 +1,1 @@
+<header><a class="logo" href="../index.php">◆ CNC<span>DOOR</span></a><nav><a href="dashboard.php">DASHBOARD</a><a href="add-design.php">ADD DESIGN</a><a href="../index.php">VIEW SITE</a><a href="logout.php">LOGOUT</a></nav></header>

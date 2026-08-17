@@ -1,0 +1,1 @@
+<?php require 'auth.php';$s=$pdo->prepare('DELETE FROM designs WHERE id=?');$s->execute([(int)($_GET['id']??0)]);header('Location: dashboard.php');exit;?>

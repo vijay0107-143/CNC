@@ -1,0 +1,1 @@
+<footer><div class="logo">◆ CNC<span>DOOR</span><p>Premium CNC design catalog.</p></div><div><b>Catalog</b><a href="designs.php?category=Main Door">Main Door</a><a href="designs.php?category=Teak Wood">Teak Wood</a></div><div><b>Admin</b><a href="admin/login.php">Admin Login</a></div></footer>
